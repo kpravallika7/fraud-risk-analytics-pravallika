@@ -1,0 +1,4 @@
+risk_segment,hour_index,txn_3h,fraud_3h,peak_rolling_fraud_rate_pct,fraud_loss_3h
+BRS-11,7,128,33,25.7813,3517.46
+BRS-03,26,223,11,4.9327,1328.62
+BRS-13,8,152,4,2.6316,5.80
